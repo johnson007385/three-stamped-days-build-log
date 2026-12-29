@@ -10,17 +10,35 @@ LINES = [
 ]
 
 
-def main():
-    text = "\n".join(LINES)
+def choose_target():
+    """Prefer /output/entry.txt, creating /output if needed.
+
+    Falls back to entry.txt in the working directory only when the
+    output folder cannot be created, matching the original behaviour.
+    """
     out = "/output/entry.txt"
     folder = os.path.dirname(out)
     if not os.path.isdir(folder):
         try:
             os.makedirs(folder)
         except OSError:
-            out = "entry.txt"
-    with open(out, "w", encoding="utf-8", newline="\n") as handle:
+            return "entry.txt"
+    return out
+
+
+def write_build(target):
+    """Write the build log verbatim: LF-joined lines, no trailing newline.
+
+    newline="" disables newline translation so the bytes on disk are
+    exactly the joined text on every platform.
+    """
+    text = "\n".join(LINES)
+    with open(target, "w", encoding="utf-8", newline="") as handle:
         handle.write(text)
+
+
+def main():
+    write_build(choose_target())
 
 
 if __name__ == "__main__":
