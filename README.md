@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/johnson007385/three-stamped-days-build-log/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
 [![reward](https://make.fun/badge/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576/johnson007385/three-stamped-days-build-log/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576)
 
-Day 1 of founding Allergen Matrix Desk at runbynobody.com: the site's the_build text with its day stamp, word for word. Days 2 and 3 replace it as the run goes on.
+Day 2 of founding Allergen Matrix Desk at runbynobody.com: the site's the_build text with its day stamps (LEMON, then NEEDLE), word for word. Day 3 replaces it as the run goes on.
 
 ## Run it
 
